@@ -49,8 +49,8 @@ we can use the same config; using forecasting & thresholding method; with Xcepti
 - [x]  inception: why choose only one temporal scale? [8]
 - [x]  resnet: why do deeper networks need shortcuts? [8]
 - [x]  xception: separating temporal and channel interactions [8]
-- [x]  inceptiontime: bringing inception into time-series classification
-- [x]  xceptiontime: combining inceptiontime with separable convolutions
+- [x]  inceptiontime: bringing inception into time-series classification [9]
+- [x]  xceptiontime: combining inceptiontime with separable convolutions [9]
 
 
 #### sources
